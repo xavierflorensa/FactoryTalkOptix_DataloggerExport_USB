@@ -94,3 +94,6 @@ Children:
   - Class: Reference
     Target: ns=9;i=59
     Direction: Forward
+  - Class: Reference
+    Target: ns=9;i=67
+    Direction: Forward
